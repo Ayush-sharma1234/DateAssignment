@@ -1,0 +1,14 @@
+C:\Users\hp\source\repos\DateFriday\DateFriday\bin\Debug\net9.0\DateFriday.exe
+C:\Users\hp\source\repos\DateFriday\DateFriday\bin\Debug\net9.0\DateFriday.deps.json
+C:\Users\hp\source\repos\DateFriday\DateFriday\bin\Debug\net9.0\DateFriday.runtimeconfig.json
+C:\Users\hp\source\repos\DateFriday\DateFriday\bin\Debug\net9.0\DateFriday.dll
+C:\Users\hp\source\repos\DateFriday\DateFriday\bin\Debug\net9.0\DateFriday.pdb
+C:\Users\hp\source\repos\DateFriday\DateFriday\obj\Debug\net9.0\DateFriday.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\source\repos\DateFriday\DateFriday\obj\Debug\net9.0\DateFriday.AssemblyInfoInputs.cache
+C:\Users\hp\source\repos\DateFriday\DateFriday\obj\Debug\net9.0\DateFriday.AssemblyInfo.cs
+C:\Users\hp\source\repos\DateFriday\DateFriday\obj\Debug\net9.0\DateFriday.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\DateFriday\DateFriday\obj\Debug\net9.0\DateFriday.dll
+C:\Users\hp\source\repos\DateFriday\DateFriday\obj\Debug\net9.0\refint\DateFriday.dll
+C:\Users\hp\source\repos\DateFriday\DateFriday\obj\Debug\net9.0\DateFriday.pdb
+C:\Users\hp\source\repos\DateFriday\DateFriday\obj\Debug\net9.0\DateFriday.genruntimeconfig.cache
+C:\Users\hp\source\repos\DateFriday\DateFriday\obj\Debug\net9.0\ref\DateFriday.dll
